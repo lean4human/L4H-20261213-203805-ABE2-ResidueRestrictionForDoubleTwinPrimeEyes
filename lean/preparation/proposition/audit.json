@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "最小邻点恰为五的十三宽度不在此定理的假设内。宽度十一的例子具有最小邻点七。",
+      "clause": "source-1",
+      "conclusion": "对于任何结构上合格的双眼，模二必须允许奇数列宽，模三排除零，模五排除二和三。",
+      "definitions": "使用两个中心及横纵各两项素性，合计八项。大中心条件保证各项是超过五的正数。",
+      "dependencies": "只用自然数加减、素数的整除性质及两方向偏移的模覆盖。没有依赖猜想或计算规模。",
+      "hypotheses": "较小中心严格大于列宽加五。这个显式界足以把模二、三、五的覆盖转化为合数矛盾。",
+      "nonvacuity": "列宽十一且中心十八与三十具有原定义的八个素数，并满足十八严格大于十六。",
+      "quantifiers": "任意自然列宽和两个自然中心均量化，结论只针对至少为五的宽度且满足素邻点的输入。",
+      "scope_and_credit": "固定版第九行的模覆盖归于数列作者。目标把原文的充分大范围落实为具体的有效界。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "余数一这一选项包括宽度三十一。宽度十三的已知见证由门槛明确排除。",
+      "clause": "source-2",
+      "conclusion": "由奇数、模三非零和模五排除二与三相交，恰余一、五、十一、十九、二十五、二十九。",
+      "definitions": "模三十余数在自然数上计算，六个候选余数逐一等于原文给出的整数。",
+      "dependencies": "三十是二、三和五的乘积。检查零至二十九的余数即可由中国剩余定理得到同一表。",
+      "hypotheses": "合法宽度仍须存在满足所有八项素性的两中心实例，且较小中心达到严格门槛。",
+      "nonvacuity": "列宽十九、中心四十二和六十满足门槛，并给出余数十九这一有效实例。",
+      "quantifiers": "任意满足门槛条件的合法宽度都被同一个有限余数集合约束。没有主张所有这些宽度均有实例。",
+      "scope_and_credit": "固定版第十行给出必要余数列表。发布说明应保留第九行的条件与作者的署名。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b5abce57bfc9b399932217c08c4766ff63e5930f4437cd6c4146a1ef077d8611",
+  "repository": "lean4human/L4H-20261213-203805-ABE2-ResidueRestrictionForDoubleTwinPrimeEyes",
+  "reviewer_operation": "site-review-8F9ld3kfoPCnT8t6716SrlX-avwrxj4cJUeKHAkuluM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第九至十行用小素数作模覆盖。列宽加五的严格界使最小邻点超过五，因此被二、三、五整除的邻点必为合数。两种方向均得到相同六类。 已核对固定版的原句、上下文以及该条发布稿件和 Lean 的对应关系。",
+  "source_digest": "6679ece8a8a9806fa880e2fecae66f165f82c43b8ac1f0fd3335276d97db3fa7",
+  "target_id": "proposition"
+}

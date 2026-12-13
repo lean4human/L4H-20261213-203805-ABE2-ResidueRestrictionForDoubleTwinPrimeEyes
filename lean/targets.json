@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "827984d99d521c5891fe6e5d3e3f826b3af8363250c45193e0c9b6713418a0f7",
-      "source": {
-        "revision": "99a8fd9a34876d566d9be2d10195c1bce8b1a09a",
-        "path": "README.md",
-        "sha256": "6679ece8a8a9806fa880e2fecae66f165f82c43b8ac1f0fd3335276d97db3fa7",
-        "authors": [
-          "Li Jingtao"
-        ],
-        "locator": "Comments, congruence classes for large centers, lines 9 and 10",
-        "prior_credit": "Li Jingtao, OEIS A401812, revision thirty-two, November 2026."
-      },
       "reading": {
         "en": {
           "statement": "If $k\\ge 5$ and the smaller center exceeds $k+5$, then $k$ is congruent to one of $1,5,11,19,25,29$ modulo $30$.",
@@ -35,7 +23,43 @@
           "title": "双孪生素数图形列宽的同余限制",
           "value": "当各个邻点素数都大于五时，同余规则限制了可能的列宽。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The source lists width thirteen as an exception when the smallest prime equals five. The strict threshold excludes that case.",
+        "correspondence": {
+          "conclusion": "If $k\\ge 5$ and the smaller center exceeds $k+5$, then $k$ is congruent to one of $1,5,11,19,25,29$ modulo $30$.",
+          "correspondence": "The explicit sufficient threshold k plus five makes all neighbor primes exceed five. Prime divisibility by two, three or five forces the residue restriction. Lean checked the modular argument.",
+          "definitions": "The two centers have exactly the source’s neighbor tests and one of its two diagonal offsets.",
+          "hypotheses": "For a width $k$, each center has prime neighbors at offsets $-1$, $1$, $-k$ and $k$. The larger center has offset $k+1$ or $k-1$ from the smaller.",
+          "reviewer": "site-review-8F9ld3kfoPCnT8t6716SrlX-avwrxj4cJUeKHAkuluM",
+          "scope": "Comments, congruence classes for large centers, lines 9 and 10",
+          "source_statement": "%C A401812 By modular covering arguments for prime constellations, for sufficiently large n_1, k cannot be a multiple of 3, nor can k be congruent to 2 or 3 modulo 5. Otherwise, at least one of the required numbers would be forced to be divisible by a prime.\n%C A401812 Combining these conditions with the requirement that k is odd, the Chinese Remainder Theorem dictates that valid column widths must be congruent to 1, 5, 11, 19, 25, or 29 modulo 30."
+        },
+        "dependencies": "Mathlib natural number arithmetic and primality.",
+        "domains": "Natural widths and centers. Primality is Mathlib Nat.Prime.",
+        "evidence": {
+          "audit_sha256": "a1754a93734f1b89dfdc852ddd239cd547448be5fe5a6454aa75efc3723033dd",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b5abce57bfc9b399932217c08c4766ff63e5930f4437cd6c4146a1ef077d8611"
+        },
+        "nonvacuity": "Width thirteen and centers eighteen and thirty are verified concrete values from the source.",
+        "preparer": "site-publication-99a8fd9a34876d566d9be2d10195c1bce8b1a09a",
+        "reviewer": "site-review-8F9ld3kfoPCnT8t6716SrlX-avwrxj4cJUeKHAkuluM",
+        "source_sha256": "6679ece8a8a9806fa880e2fecae66f165f82c43b8ac1f0fd3335276d97db3fa7",
+        "target_digest": "827984d99d521c5891fe6e5d3e3f826b3af8363250c45193e0c9b6713418a0f7"
+      },
+      "source": {
+        "authors": [
+          "Li Jingtao"
+        ],
+        "locator": "Comments, congruence classes for large centers, lines 9 and 10",
+        "path": "README.md",
+        "prior_credit": "Li Jingtao, OEIS A401812, revision thirty-two, November 2026.",
+        "revision": "99a8fd9a34876d566d9be2d10195c1bce8b1a09a",
+        "sha256": "6679ece8a8a9806fa880e2fecae66f165f82c43b8ac1f0fd3335276d97db3fa7"
+      },
+      "state": "ready",
+      "target_digest": "827984d99d521c5891fe6e5d3e3f826b3af8363250c45193e0c9b6713418a0f7"
     }
   }
 }
