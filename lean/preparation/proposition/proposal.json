@@ -1,0 +1,81 @@
+{
+  "clauses": [
+    {
+      "excerpt": "By modular covering arguments for prime constellations, for sufficiently large n_1, k cannot be a multiple of 3, nor can k be congruent to 2 or 3 modulo 5. Otherwise, at least one of the required numbers would be forced to be divisible by a prime.",
+      "id": "source-1",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ k n₁ n₂ : ℕ, 5 ≤ k → k + 5 < n₁ →\n    strictDoubleTwinPrimeEye k n₁ n₂ →\n      k % 30 = 1 ∨ k % 30 = 5 ∨ k % 30 = 11 ∨ k % 30 = 19 ∨ k % 30 = 25 ∨ k % 30 = 29",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Combining these conditions with the requirement that k is odd, the Chinese Remainder Theorem dictates that valid column widths must be congruent to 1, 5, 11, 19, 25, or 29 modulo 30.",
+      "id": "source-2",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ k n₁ n₂ : ℕ, 5 ≤ k → k + 5 < n₁ →\n    strictDoubleTwinPrimeEye k n₁ n₂ →\n      k % 30 = 1 ∨ k % 30 = 5 ∨ k % 30 = 11 ∨ k % 30 = 19 ∨ k % 30 = 25 ∨ k % 30 = 29",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-99a8fd9a34876d566d9be2d10195c1bce8b1a09a",
+  "reading": {
+    "en": {
+      "contribution": "The congruence rule limits the possible widths once each neighbor prime exceeds five.",
+      "credit": "Li Jingtao, OEIS A401812, revision thirty-two, November 2026.",
+      "motivation": "The congruence rule limits the possible widths once each neighbor prime exceeds five.",
+      "statement": "If $k\\ge 5$ and the smaller center exceeds $k+5$, then $k$ is congruent to one of $1,5,11,19,25,29$ modulo $30$.",
+      "title": "Residue classes for double twin prime eye widths"
+    },
+    "zh": {
+      "contribution": "当各个邻点素数都大于五时，同余规则限制了可能的列宽。",
+      "credit": "Li Jingtao，整数数列在线百科全书 A401812，二〇二六年十一月第三十二版。",
+      "motivation": "当各个邻点素数都大于五时，同余规则限制了可能的列宽。",
+      "statement": "若 $k\\ge5$ 且较小中心大于 $k+5$，则 $k$ 模 $30$ 的余数属于 $1,5,11,19,25,29$。",
+      "title": "双孪生素数图形列宽的同余限制"
+    }
+  },
+  "repository": "lean4human/L4H-20261213-203805-ABE2-ResidueRestrictionForDoubleTwinPrimeEyes",
+  "review_scope": {
+    "boundary_cases": "The source lists width thirteen as an exception when the smallest prime equals five. The strict threshold excludes that case.",
+    "correspondence": {
+      "conclusion": "If $k\\ge 5$ and the smaller center exceeds $k+5$, then $k$ is congruent to one of $1,5,11,19,25,29$ modulo $30$.",
+      "correspondence": "The explicit sufficient threshold k plus five makes all neighbor primes exceed five. Prime divisibility by two, three or five forces the residue restriction. Lean checked the modular argument.",
+      "definitions": "The two centers have exactly the source’s neighbor tests and one of its two diagonal offsets.",
+      "hypotheses": "For a width $k$, each center has prime neighbors at offsets $-1$, $1$, $-k$ and $k$. The larger center has offset $k+1$ or $k-1$ from the smaller.",
+      "reviewer": "site-review-8F9ld3kfoPCnT8t6716SrlX-avwrxj4cJUeKHAkuluM",
+      "scope": "Comments, congruence classes for large centers, lines 9 and 10",
+      "source_statement": "%C A401812 By modular covering arguments for prime constellations, for sufficiently large n_1, k cannot be a multiple of 3, nor can k be congruent to 2 or 3 modulo 5. Otherwise, at least one of the required numbers would be forced to be divisible by a prime.\n%C A401812 Combining these conditions with the requirement that k is odd, the Chinese Remainder Theorem dictates that valid column widths must be congruent to 1, 5, 11, 19, 25, or 29 modulo 30."
+    },
+    "dependencies": "Mathlib natural number arithmetic and primality.",
+    "domains": "Natural widths and centers. Primality is Mathlib Nat.Prime.",
+    "nonvacuity": "Width thirteen and centers eighteen and thirty are verified concrete values from the source.",
+    "preparer": "site-publication-99a8fd9a34876d566d9be2d10195c1bce8b1a09a",
+    "reviewer": "site-review-8F9ld3kfoPCnT8t6716SrlX-avwrxj4cJUeKHAkuluM",
+    "source_sha256": "6679ece8a8a9806fa880e2fecae66f165f82c43b8ac1f0fd3335276d97db3fa7",
+    "target_digest": "827984d99d521c5891fe6e5d3e3f826b3af8363250c45193e0c9b6713418a0f7"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Li Jingtao"
+    ],
+    "locator": "Comments, congruence classes for large centers, lines 9 and 10",
+    "path": "README.md",
+    "prior_credit": "Li Jingtao, OEIS A401812, revision thirty-two, November 2026.",
+    "revision": "99a8fd9a34876d566d9be2d10195c1bce8b1a09a",
+    "sha256": "6679ece8a8a9806fa880e2fecae66f165f82c43b8ac1f0fd3335276d97db3fa7"
+  },
+  "source_digest": "6679ece8a8a9806fa880e2fecae66f165f82c43b8ac1f0fd3335276d97db3fa7",
+  "sources": {
+    "README.md": {
+      "sha256": "6679ece8a8a9806fa880e2fecae66f165f82c43b8ac1f0fd3335276d97db3fa7"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\n\ndef strictDoubleTwinPrimeEye (k n₁ n₂ : ℕ) : Prop :=\n  k < n₁ ∧ (n₂ = n₁ + k + 1 ∨ n₂ + 1 = n₁ + k) ∧\n    Nat.Prime (n₁ - 1) ∧ Nat.Prime (n₁ + 1) ∧ Nat.Prime (n₁ - k) ∧\n    Nat.Prime (n₁ + k) ∧ Nat.Prime (n₂ - 1) ∧ Nat.Prime (n₂ + 1) ∧\n    Nat.Prime (n₂ - k) ∧ Nat.Prime (n₂ + k)\n\ndef wishpool_target_prop : Prop :=\n  ∀ k n₁ n₂ : ℕ, 5 ≤ k → k + 5 < n₁ →\n    strictDoubleTwinPrimeEye k n₁ n₂ →\n      k % 30 = 1 ∨ k % 30 = 5 ∨ k % 30 = 11 ∨ k % 30 = 19 ∨ k % 30 = 25 ∨ k % 30 = 29\n",
+    "state": "preparing",
+    "target_digest": "827984d99d521c5891fe6e5d3e3f826b3af8363250c45193e0c9b6713418a0f7"
+  },
+  "target_id": "proposition"
+}
