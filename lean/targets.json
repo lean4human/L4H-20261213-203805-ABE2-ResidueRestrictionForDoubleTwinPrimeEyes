@@ -9,5 +9,33 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-203805-ABE2-ResidueRestrictionForDoubleTwinPrimeEyes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "827984d99d521c5891fe6e5d3e3f826b3af8363250c45193e0c9b6713418a0f7",
+      "source": {
+        "revision": "99a8fd9a34876d566d9be2d10195c1bce8b1a09a",
+        "path": "README.md",
+        "sha256": "6679ece8a8a9806fa880e2fecae66f165f82c43b8ac1f0fd3335276d97db3fa7",
+        "authors": [
+          "Li Jingtao"
+        ],
+        "locator": "Comments, congruence classes for large centers, lines 9 and 10",
+        "prior_credit": "Li Jingtao, OEIS A401812, revision thirty-two, November 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "If $k\\ge 5$ and the smaller center exceeds $k+5$, then $k$ is congruent to one of $1,5,11,19,25,29$ modulo $30$.",
+          "title": "Residue classes for double twin prime eye widths",
+          "value": "The congruence rule limits the possible widths once each neighbor prime exceeds five."
+        },
+        "zh": {
+          "statement": "若 $k\\ge5$ 且较小中心大于 $k+5$，则 $k$ 模 $30$ 的余数属于 $1,5,11,19,25,29$。",
+          "title": "双孪生素数图形列宽的同余限制",
+          "value": "当各个邻点素数都大于五时，同余规则限制了可能的列宽。"
+        }
+      }
+    }
+  }
 }
